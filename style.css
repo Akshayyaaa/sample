@@ -1,0 +1,44 @@
+body {
+    background-color: #ffffff;
+    margin: 0;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: #381db1;
+}
+
+.task {
+    background-color: white;
+    padding: 20px;
+    margin: 10px auto;
+    width: 500px;
+    border-radius: 10px;
+}
+
+.task-container {
+    background-color: white;
+    padding: 20px;
+    margin: 10px auto;
+    width: 500px;
+    border-radius: 10px;
+    border: 1px solid rgb(0, 0, 0);
+}
+
+#input {
+    width: 250px;
+    margin: 10px ;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+
+#addbtn {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: #075704;
+    color: white;
+    cursor: pointer;
+}
